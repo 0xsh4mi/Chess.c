@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Test binaries (keep the sources)
+tests/test_*
+!tests/test_*.c
+
+compile_commands.json
+.cache/
+assets/
